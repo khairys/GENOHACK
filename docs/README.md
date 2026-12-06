@@ -1,7 +1,6 @@
 # Dokumentasi BantengPanel
 
 - [Status implementasi audit](AUDIT_IMPLEMENTATION_STATUS.md)
-- [Audit historis dan rencana perbaikan](MVP_AUDIT_DAN_RENCANA_PERBAIKAN.md)
 - [Spesifikasi MVP](MVP_SPEC.md)
 - [Protokol ilmiah 2.0](SCIENTIFIC_PROTOCOL.md)
 - [Provenance sumber](DATA_PROVENANCE.md)

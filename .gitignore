@@ -57,3 +57,10 @@ desktop.ini
 !artifacts/public/figures/*.png
 !artifacts/demo/frames/*.png
 node_modules/
+
+# Local AI tooling and private competition material
+.claude/
+.openai/
+DriveKit/
+AGENTS.md
+CLAUDE.md

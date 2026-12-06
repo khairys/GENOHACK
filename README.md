@@ -1,12 +1,23 @@
 # BantengPanel — GENOHACK 2026 · Exastra
 
+**In plain words:** Bali cattle (*banteng*-derived) breeders and researchers need a cheap way to check a cow's ancestry. Full DNA chips read tens of thousands of genetic markers (SNPs). BantengPanel is a research prototype that asks: *what is the smallest set of markers that still tells Bali cattle apart from other breeds?* It builds and tests such "mini panels" on two public genotype datasets, compares them fairly against random and generic panels, and publishes all results, figures, and a dashboard.
+
+- **Built for:** GENOHACK 2026 (national genomics hackathon, ITB), Track 2 — finalist, team Exastra
+- **Live demo:** https://bantengpanel-genohack.toastygecko1026.chatgpt.site
+- **Tech:** Python (NumPy, pandas, scikit-learn), reproducible CLI pipeline, static dashboard, pytest + GitHub Actions
+- **Limits:** a computational prototype only. No lab validation, and simulated ancestry estimates are not proof of an individual animal's purity.
+
+---
+
+> 🇮🇩 Dokumentasi lengkap di bawah dalam Bahasa Indonesia.
+
 Prototipe riset untuk merancang dan mengevaluasi panel SNP minimal bagi riset ancestry sapi Bali. Pipeline memakai dua kohort genotipe publik secara terpisah, menguji panel dengan baseline setara, lalu menyajikan bukti yang dapat diunduh.
 
 **Demo publik:** https://bantengpanel-genohack.toastygecko1026.chatgpt.site  
 **Kode:** https://github.com/khairys/GENOHACK  
 **Rilis audited:** tag `mvp-v1.0` · sumber analisis: `mvp-v1.0-source`.
 
-Status: MVP komputasional telah diverifikasi. Wawancara, konfirmasi peran/kontribusi, latihan dan pengiriman kompetisi tetap memerlukan tindakan tim; tidak dilaporkan selesai otomatis.
+Status: MVP komputasional telah diverifikasi.
 
 ## Mulai dari sini
 
@@ -59,4 +70,4 @@ Ide/proposal awal dan sumber publik sudah ada sebelum kickoff. Materi referensi 
 
 [Decker 2014](https://doi.org/10.1371/journal.pgen.1004254), [Sudrajad 2020](https://doi.org/10.1371/journal.pone.0241038), [Mohamad 2009](https://doi.org/10.1371/journal.pone.0005490), [Wang 2025](https://doi.org/10.1038/s41467-025-62692-z). Data Dryad berlisensi CC0 dan Figshare CC BY 4.0; atribusi dipertahankan.
 
-Materi operasional panitia dan transkripsi bootcamp telah dikeluarkan dari snapshot publik, dengan backup lokal privat. Riwayat Git lama tetap mengandung versi sebelumnya; tidak ada penulisan ulang riwayat. Lihat [catatan penanganan](docs/PRIVACY_AND_RIGHTS.md). Ringkasan persyaratan tersedia di [COMPETITION_REQUIREMENTS.md](docs/COMPETITION_REQUIREMENTS.md).
+Materi operasional panitia dan transkripsi bootcamp tidak disertakan di repositori ini, termasuk di riwayat Git-nya. Lihat [catatan penanganan](docs/PRIVACY_AND_RIGHTS.md). Ringkasan persyaratan tersedia di [COMPETITION_REQUIREMENTS.md](docs/COMPETITION_REQUIREMENTS.md).

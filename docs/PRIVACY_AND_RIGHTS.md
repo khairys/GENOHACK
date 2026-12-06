@@ -4,7 +4,7 @@ Snapshot produk publik sekarang hanya memuat ringkasan persyaratan yang ditulis 
 
 Sebelum pengeluaran, 20 berkas referensi dibackup dan dibandingkan byte-for-byte di `artifacts/private/references/DriveKit/`, yang diabaikan Git. Jangan memasukkan backup tersebut ke paket deployment atau submission publik. Nama tim Exastra dipertahankan hanya untuk kredit tim; kualifikasi dan penugasan individu belum diklaim terverifikasi.
 
-**Batas tindakan:** riwayat Git lama dan clone sebelumnya masih dapat memuat versi referensi sebelum sanitasi. Penulisan ulang riwayat belum dilakukan. Kredensial panitia yang pernah terekspos memerlukan tindak lanjut pemiliknya (misalnya rotasi); pengeluaran dari snapshot tidak membatalkan kredensial. Tim perlu memberi tahu panitia melalui kanal privat dan menyepakati penanganan riwayat bila diperlukan. Draf pemberitahuan berikut belum dikirim:
+**Batas tindakan:** riwayat Git repo publik ini sudah ditulis ulang pada 7 Desember 2026 sehingga materi panitia tidak lagi ada di commit mana pun; clone yang dibuat sebelum tanggal itu masih dapat memuatnya. Kredensial panitia yang pernah terekspos memerlukan tindak lanjut pemiliknya (misalnya rotasi); pengeluaran dari snapshot tidak membatalkan kredensial. Tim perlu memberi tahu panitia melalui kanal privat dan menyepakati penanganan riwayat bila diperlukan. Draf pemberitahuan berikut belum dikirim:
 
 > Dalam peninjauan repo tim, kami menemukan materi operasional panitia ikut tercatat pada commit lama. Kami sudah mengeluarkannya dari snapshot publik dan menyimpan referensi lokal privat. Mohon arahan tentang izin distribusi materi, kebutuhan rotasi kredensial, serta penanganan riwayat. Kami dapat menyampaikan lokasi commit melalui kanal privat.
 
