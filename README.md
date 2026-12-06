@@ -70,4 +70,4 @@ Ide/proposal awal dan sumber publik sudah ada sebelum kickoff. Materi referensi 
 
 [Decker 2014](https://doi.org/10.1371/journal.pgen.1004254), [Sudrajad 2020](https://doi.org/10.1371/journal.pone.0241038), [Mohamad 2009](https://doi.org/10.1371/journal.pone.0005490), [Wang 2025](https://doi.org/10.1038/s41467-025-62692-z). Data Dryad berlisensi CC0 dan Figshare CC BY 4.0; atribusi dipertahankan.
 
-Materi operasional panitia dan transkripsi bootcamp tidak disertakan di repositori ini, termasuk di riwayat Git-nya. Lihat [catatan penanganan](docs/PRIVACY_AND_RIGHTS.md). Ringkasan persyaratan tersedia di [COMPETITION_REQUIREMENTS.md](docs/COMPETITION_REQUIREMENTS.md).
+Materi operasional panitia dan transkripsi bootcamp tidak disertakan di versi terbaru repositori ini. Lihat [catatan penanganan](docs/PRIVACY_AND_RIGHTS.md). Ringkasan persyaratan tersedia di [COMPETITION_REQUIREMENTS.md](docs/COMPETITION_REQUIREMENTS.md).
